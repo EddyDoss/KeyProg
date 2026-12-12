@@ -15,6 +15,7 @@ KeyProg is a multi-device control application designed to streamline Android sta
 - Android Open Accessory 2.0 (AOAv2) communication.
 - HID-based interaction for repeatable device operations.
 - Designed for batch preparation and provisioning workflows.
+- Parallel input workflows using HID emulation on compatible Android devices.
 
 ## Use Cases
 
@@ -26,9 +27,23 @@ KeyProg is a multi-device control application designed to streamline Android sta
 
 A host application coordinates communication with compatible Android devices through a USB hub and the AOAv2 protocol. Device compatibility depends on hardware and Android implementation.
 
+A host-side application coordinates multiple Android Open Accessory 2.0 sessions through a USB hub.
+
+```mermaid
+flowchart LR
+    K[KeyProg host] --> H[USB hub]
+    H --> A[Android device A]
+    H --> B[Android device B]
+    H --> C[Android device C]
+```
+
 ## Technology Stack
 
 Android Open Accessory 2.0 (AOAv2), USB, Human Interface Device (HID) communication and deployment automation.
+
+## Engineering Focus
+
+USB device coordination, AOAv2 protocol handling, HID emulation and repeatable input operations. Compatibility depends on the Android device and USB hardware.
 
 ## Screenshots & Demonstrations
 
@@ -36,7 +51,9 @@ Visual demonstrations and screenshots will be added as the public documentation 
 
 ## Project Status
 
-This repository presents the project for professional portfolio and documentation purposes. It does not contain application source code, installers or downloadable builds. The description reflects the project's intended scope and is not a guarantee of production readiness or compatibility.
+**Functional application.**
+
+This repository is a public documentation showcase, not a software distribution. Source code, installers and downloadable builds are not included. Functional status does not imply universal hardware compatibility or independent certification.
 
 ## Roadmap
 
