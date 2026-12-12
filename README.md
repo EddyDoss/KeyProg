@@ -45,6 +45,16 @@ Android Open Accessory 2.0 (AOAv2), USB, Human Interface Device (HID) communicat
 
 USB device coordination, AOAv2 protocol handling, HID emulation and repeatable input operations. Compatibility depends on the Android device and USB hardware.
 
+## Operational Value
+
+When preparing batches of Android devices, technicians often repeat the same input operations on each terminal. KeyProg coordinates HID input across compatible AOAv2 devices connected through a USB hub.
+
+- Mutualizes repeated input operations across a batch.
+- Reduces physical interaction with individual terminals.
+- Supports repeatable device setup workflows on compatible hardware.
+
+See the [workflow and operational impact case study](docs/BUSINESS-IMPACT.md) for a representative workflow, process diagrams, limitations and evaluation criteria.
+
 ## Screenshots & Demonstrations
 
 Visual demonstrations and screenshots will be added as the public documentation evolves.
